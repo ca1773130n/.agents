@@ -1,5 +1,7 @@
 # jev — ten-levels-of-jev extensions for Claude Code and Codex
 
+> **2026-12-19:** the hooks are removed from every Claude Code and Codex home. The bash and write gates had been off in `config.json` since 2026-10-08, so nothing was guarded. The `jev` MCP server in `~/.codex-personal2` stays. Backups of the old settings: none kept past this session; re-add from the table below if wanted.
+
 Ports of the six pi extensions from <https://github.com/disler/ten-levels-of-jev> (vendored decision
 code in `vendor/`, unchanged, MIT). Installed 2026-10-03 into `~/.claude-personal1`,
 `~/.claude-personal2` and `~/.codex-personal2`. Uses `TYPESAFE_API_KEY` (exported in `~/.zshrc`).
